@@ -1,0 +1,20 @@
+name: PlatformIO Build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install PlatformIO
+        run: pip install platformio
+      - name: Build UNO
+        run: pio run -e uno
+      - name: Build Wokwi firmware
+        run: pio run -e uno_wokwi

@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/uno_wokwi/firmware.hex'
+elf = '.pio/build/uno_wokwi/firmware.elf'
+
